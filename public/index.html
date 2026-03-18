@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一句话选电影</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <main class="container">
+      <section class="hero">
+        <p class="badge">Movie Copilot</p>
+        <h1>一句话，说出你现在的状态</h1>
+        <p class="sub">我们把“选电影 + 找资源”压缩成一次输入。</p>
+      </section>
+
+      <section class="card input-card">
+        <label for="query">现在想看什么？</label>
+        <div class="row">
+          <input id="query" type="text" placeholder="例如：今天很累，想看治愈一点的" />
+          <button id="submitBtn">立即推荐</button>
+        </div>
+        <p class="hint">示例：压力很大想被鼓励 / 想看刺激反转的 / 下班只想轻松笑一笑</p>
+      </section>
+
+      <section class="card" id="statusCard">
+        <p id="statusText">输入一句话后，AI 会给你 2-3 部适配当下状态的电影。</p>
+      </section>
+
+      <section id="resultList" class="result-list"></section>
+    </main>
+
+    <template id="resultTpl">
+      <article class="card result-item">
+        <div class="title-row">
+          <h3 class="movie-title"></h3>
+          <span class="movie-meta"></span>
+        </div>
+        <p class="reason"></p>
+        <div class="tag-row"></div>
+        <div class="link-row"></div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

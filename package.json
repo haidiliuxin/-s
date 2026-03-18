@@ -1,0 +1,16 @@
+{
+  "name": "movie-mood-recommender",
+  "version": "1.0.0",
+  "description": "一句话情绪选电影并聚合跳转平台",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.19.2",
+    "openai": "^6.32.0"
+  }
+}
